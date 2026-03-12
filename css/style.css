@@ -1,0 +1,11 @@
+.active {
+    color: red !important;
+}
+
+a {
+    text-decoration: none;
+}
+
+.sectionColor {
+    background-color: #b12828;
+}
